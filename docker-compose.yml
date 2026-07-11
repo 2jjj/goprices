@@ -7,3 +7,4 @@ services:
       - DB_PATH=/app/data/goprices.db
     volumes:
       - ./data:/app/data
+      - ./.env:/app/.env:ro
