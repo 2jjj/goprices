@@ -1,0 +1,7 @@
+.env
+*.db
+*.exe
+*.log
+.idea/
+.vscode/
+*.png
