@@ -1,0 +1,10 @@
+.git
+.env
+*.db
+*.exe
+*.log
+*.png
+.idea
+.vscode
+data
+README.md

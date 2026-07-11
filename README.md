@@ -30,6 +30,14 @@ go run cmd/bot/main.go
 
 3. Adiciona o bot no seu servidor do Discord e usa os comandos.
 
+### Com Docker
+
+```bash
+docker compose up -d
+```
+
+O banco de dados fica em `./data/` pra persistir entre as vezes que o container reinicia.
+
 ## Stack
 
 - **Go** — linguagem principal
